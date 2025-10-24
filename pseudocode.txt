@@ -1,0 +1,23 @@
+Player vs Computer Rock Paper Scissors
+1. Write function called getComputerChoice = it generates random answers with Math.random
+ - write a variable computer_guess with the value of Math.floor and Math.random * 3 so that it will be a whole integer 0, 1, 2
+ - write if else statements based on the values of the variable computer_guess
+
+2. Write function to get player choice using prompt()
+ - getHumanChoice  will get the answer from user
+ - use console.log() to display user input answer
+
+3. Write 2 global variables to keep track of player and pc score
+ - humanScore = 0: keeps track of the player's score
+ - computerScore = 0: keeps track of the computer score
+
+4. Write playRound function for rounds 
+ - humanChoice and computerChoice as arguments
+ - if statements to compare pc and human choice then increments based on points and winner
+ - humanChoice must be case INSENSITIVE ("Rock", "rock, "ROCK")
+ - console.log() to display the winner
+ - increment humanScore or computerScore depending on points and winner
+
+5. function playGame
+ - use loop to run the playRound 5 times
+ - this function should display the winner
